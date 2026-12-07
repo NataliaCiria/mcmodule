@@ -1,8 +1,29 @@
+# Internal helper: check that the complete key tables of all nodes are
+# identical, i.e. same columns in the same order, same values in the same row
+# order. Row names are ignored: aggregation helpers (unique(), addvar())
+# can leave unsorted or duplicated row names behind.
+identical_key_tables <- function(nodes_keys) {
+  ref <- nodes_keys[[1]]
+  rownames(ref) <- NULL
+  all(vapply(nodes_keys, function(k) {
+    rownames(k) <- NULL
+    identical(names(k), names(ref)) &&
+      identical(as.matrix(k), as.matrix(ref))
+  }, logical(1)))
+}
+
 #' Combine Probabilities Assuming Independence
 #'
 #' Combines probabilities of multiple independent events using the formula:
 #' P(at least one) = 1 - (1-P(A)) * (1-P(B)) * ... Automatically matches
 #' dimensions and keys.
+#'
+#' Aggregated nodes (those carrying `agg_keys`, as created by
+#' [agg_variates()] or [trial_totals()]) are combined directly when their
+#' complete key tables align: one shared data name, same number of variates,
+#' and identical key columns, values and order. This accepts any number of
+#' aggregated nodes. Unaligned combinations fall back to pairwise matching
+#' via [mc_match()], which requires exactly two nodes.
 #'
 #' @param mcmodule (mcmodule object). Module containing node list and data frames.
 #' @param mc_names (character vector). Node names to combine.
@@ -168,22 +189,33 @@ at_least_one <- function(
     })
     names(nodes_keys) <- mc_names
 
-    # Check that data_name, dimensions and keys are identical
-    if (
-      length(data_name) == 1 &&
-      length(unique(nodes_dim)) == 1 &&
-      all(!nodes_agg) &&
-      length(unique(nodes_common_keys)) == 1
-    ) {
-      data <- nodes_common_keys[[1]]
-      keys_names <- nodes_common_keys_names
+    # Check whether the nodes are aligned for direct combination.
+    # Unaggregated inputs request one shared data_name, identical dimensions and 
+    # identical common key tables (shared columns only).
+    # Aggregated inputs combine directly when ALL nodes are
+    # aggregated and their COMPLETE key tables are identical (columns,
+    # values and row order), any number of nodes is accepted.
+    direct_combine <- length(data_name) == 1 &&
+      length(unique(nodes_dim)) == 1 && (
+        (all(!nodes_agg) && length(unique(nodes_common_keys)) == 1) ||
+          (all(nodes_agg) && identical_key_tables(nodes_keys))
+      )
+
+    if (direct_combine) {
+      if (all(nodes_agg)) {
+        # Aggregated nodes: use the complete key table of the first node
+        data <- nodes_keys[[1]]
+        keys_names <- names(nodes_keys[[1]])
+      } else {
+        data <- nodes_common_keys[[1]]
+        keys_names <- nodes_common_keys_names
+      }
 
       # Loop to get the combined probability of all mcnodes
       for (mc_name in mc_names) {
         p_i <- mcmodule$node_list[[mc_name]][["mcnode"]]
         p_all <- 1 - ((1 - p_all) * (1 - p_i))
       }
-
     } else {
       if (length(mc_names) != 2) {
         stop(
