@@ -22,6 +22,8 @@
 
 * `at_least_one()` now combines nodes directly when every input comes from `sample_design`, avoiding unnecessary key matching (#96).
 
+* `at_least_one()` now combines aggregated nodes directly when their complete key tables align, accepting any number of nodes (#113).
+
 * `create_mcnodes()` now constructs `mcdata` and `mcstoc` nodes directly instead of generating and parsing R code. Configured transformation expressions continue to be evaluated as R code.
 
 * `eval_module()` now reports clearer errors for unnamed or duplicated expression blocks and unsupported expression statements.
@@ -62,7 +64,6 @@
 * `sample_space` now accepts a single numeric value (e.g. `"1"`, `"c(1)"`, `"c('1')"` or `"value = 1"`) as a constant input, equivalent to `"min = 1, max = 1"`, and `check_mctable()` accepts bare numeric values.
 
 * `eval_module()` no longer fails when a multi-line quoted expression is passed directly to `exp`. The expression is named `"exp"` and the existing warning recommends naming it explicitly.
-
 
 # mcmodule 1.3.1
 

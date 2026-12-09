@@ -36,6 +36,14 @@ Combines probabilities of multiple independent events using the formula:
 P(at least one) = 1 - (1-P(A)) * (1-P(B)) * ... Automatically matches
 dimensions and keys.
 }
+\details{
+Aggregated nodes (those carrying \code{agg_keys}, as created by
+\code{\link[=agg_variates]{agg_variates()}} or \code{\link[=trial_totals]{trial_totals()}}) are combined directly when their
+complete key tables align: one shared data name, same number of variates,
+and identical key columns, values and order. This accepts any number of
+aggregated nodes. Unaligned combinations fall back to pairwise matching
+via \code{\link[=mc_match]{mc_match()}}, which requires exactly two nodes.
+}
 \examples{
 module <- list(
   node_list = list(
