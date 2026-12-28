@@ -1,0 +1,532 @@
+date,year,month,period,category,taric,commodity,partner_code,partner,trade_value_usd,qty,qty_unit,net_weight_kg,alt_qty,alt_qty_unit
+2022-01-01,2022,1,202201,live_goat,010420,Goats; live,251,France,2590.789,51,u,902.91,51,u
+2022-01-01,2022,1,202201,live_sheep,010410,Sheep; live,251,France,1193148.492,27044,u,362703.24,27044,u
+2022-01-01,2022,1,202201,live_sheep,010410,Sheep; live,380,Italy,105693.816,2657,u,15263.4,2657,u
+2022-01-01,2022,1,202201,live_sheep,010410,Sheep; live,300,Greece,22832.386,2,u,3363.33,2,u
+2022-01-01,2022,1,202201,live_sheep,010410,Sheep; live,620,Portugal,13854.576,210,u,2580.5,210,u
+2022-01-01,2022,1,202201,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",276,Germany,4219.836,0,N/A,NA,612.55,u
+2022-01-01,2022,1,202201,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",842,USA,859945.871,6100,kg,6100,3000,u
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,93404.372,83627,kg,83627,83627,kg
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,48943.595,74548.5,kg,74548.5,74548.5,kg
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,31236.112,24949,kg,24949,24949,kg
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,20599.294,22768,kg,22768,22768,kg
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,13441.598,4610,kg,4610,4610,kg
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1756.414,257.63,kg,257.63,257.63,kg
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,1008.041,18.01,kg,18.01,18.01,kg
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,208.333,0.5,kg,0.5,0.5,kg
+2022-01-01,2022,1,202201,raw_wool_sheep,5101,"Wool, not carded or combed",156,China,113.71,5,kg,5,5,kg
+2022-02-01,2022,2,202202,live_goat,010420,Goats; live,251,France,4820.546,77,u,1577.23,77,u
+2022-02-01,2022,2,202202,live_sheep,010410,Sheep; live,251,France,666245.3,14081,u,178538,14081,u
+2022-02-01,2022,2,202202,live_sheep,010410,Sheep; live,380,Italy,148725.166,3514,u,19723.5,3514,u
+2022-02-01,2022,2,202202,live_sheep,010410,Sheep; live,300,Greece,125712.769,428,u,15042,428,u
+2022-02-01,2022,2,202202,live_sheep,010410,Sheep; live,620,Portugal,13735.041,161,u,2112.5,161,u
+2022-02-01,2022,2,202202,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",276,Germany,6479.73,0,N/A,NA,915.56,u
+2022-02-01,2022,2,202202,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",704,Viet Nam,49936.991,345,kg,345,1000,u
+2022-02-01,2022,2,202202,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",251,France,1158.87,2,kg,2,3,u
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,260955.445,534920.2,kg,534920.2,534920.2,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,187125.982,13423,kg,13423,13423,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,174633.956,21781,kg,21781,21781,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,78346.012,114243.3,kg,114243.3,114243.3,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,69447.633,73990,kg,73990,73990,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,57959.445,19438,kg,19438,19438,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,23184.352,7294.3,kg,7294.3,7294.3,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,12308.547,4917,kg,4917,4917,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2401.625,330.99,kg,330.99,330.99,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",246,Finland,76.83,0.2,kg,0.2,0.2,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",528,Netherlands,74.981,0.2,kg,0.2,0.2,kg
+2022-02-01,2022,2,202202,raw_wool_sheep,5101,"Wool, not carded or combed",208,Denmark,68.596,0.2,kg,0.2,0.2,kg
+2022-03-01,2022,3,202203,live_goat,010420,Goats; live,251,France,3952.301,61,u,1369.45,61,u
+2022-03-01,2022,3,202203,live_sheep,010410,Sheep; live,251,France,359773.921,5156,u,101624.91,5156,u
+2022-03-01,2022,3,202203,live_sheep,010410,Sheep; live,380,Italy,179692.36,9650.5,u,17488,9650.5,u
+2022-03-01,2022,3,202203,live_sheep,010410,Sheep; live,300,Greece,20560.271,1,u,2377,1,u
+2022-03-01,2022,3,202203,live_sheep,010410,Sheep; live,620,Portugal,3305.687,90,u,675,90,u
+2022-03-01,2022,3,202203,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",276,Germany,5280.306,0,N/A,NA,636.39,u
+2022-03-01,2022,3,202203,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",704,Viet Nam,49636.289,370,kg,370,1000,u
+2022-03-01,2022,3,202203,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,193188.973,38844,kg,38844,38844,kg
+2022-03-01,2022,3,202203,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,168722.13,163398.2,kg,163398.2,163398.2,kg
+2022-03-01,2022,3,202203,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,45915.562,29496,kg,29496,29496,kg
+2022-03-01,2022,3,202203,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,28894.271,874,kg,874,874,kg
+2022-03-01,2022,3,202203,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,16281.819,26080.6,kg,26080.6,26080.6,kg
+2022-03-01,2022,3,202203,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2697.969,447.28,kg,447.28,447.28,kg
+2022-04-01,2022,4,202204,live_sheep,010410,Sheep; live,251,France,185995.041,2173,u,44724.25,2173,u
+2022-04-01,2022,4,202204,live_sheep,010410,Sheep; live,380,Italy,112371.276,2877.9,u,35542.16,2877.9,u
+2022-04-01,2022,4,202204,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",620,Portugal,16603.71,18055.5,kg,18055.5,18055.5,u
+2022-04-01,2022,4,202204,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",276,Germany,1645.021,70.71,kg,70.71,201.93,u
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,299724.383,500980,kg,500980,500980,kg
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,163599.867,5034,kg,5034,5034,kg
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,126679.651,132968,kg,132968,132968,kg
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,62194.256,12815,kg,12815,12815,kg
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,42856.554,54164,kg,54164,54164,kg
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,42662.066,22911,kg,22911,22911,kg
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",792,Türkiye,39287.702,24620,kg,24620,24620,kg
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,15935.999,4020.8,kg,4020.8,4020.8,kg
+2022-04-01,2022,4,202204,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,992.024,114.08,kg,114.08,114.08,kg
+2022-05-01,2022,5,202205,live_goat,010420,Goats; live,251,France,3242.733,51,u,1019.7,51,u
+2022-05-01,2022,5,202205,live_sheep,010410,Sheep; live,251,France,234413.171,1571,u,62640,1571,u
+2022-05-01,2022,5,202205,live_sheep,010410,Sheep; live,380,Italy,53978.912,857,u,4575.48,857,u
+2022-05-01,2022,5,202205,live_sheep,010410,Sheep; live,620,Portugal,10515.029,129,u,3190,129,u
+2022-05-01,2022,5,202205,live_sheep,010410,Sheep; live,20,Andorra,6873.063,183,u,5490,183,u
+2022-05-01,2022,5,202205,live_sheep,010410,Sheep; live,568,"Other Europe, nes",6752.468,158,u,4740,158,u
+2022-05-01,2022,5,202205,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",807,North Macedonia,22585.097,22000,kg,22000,5100,u
+2022-05-01,2022,5,202205,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",620,Portugal,8418.857,9186.25,kg,9186.25,9186.25,u
+2022-05-01,2022,5,202205,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",276,Germany,2165.673,770.77,kg,770.77,269.9,u
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,87123.394,2745,kg,2745,2745,kg
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",858,Uruguay,51373.121,25045,kg,25045,25045,kg
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,48083.398,45665,kg,45665,45665,kg
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,41537.58,22209,kg,22209,22209,kg
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,39635.524,12493,kg,12493,12493,kg
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",76,Brazil,35649.608,18194,kg,18194,18194,kg
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,24792.714,36520,kg,36520,36520,kg
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,24288.236,34756.5,kg,34756.5,34756.5,kg
+2022-05-01,2022,5,202205,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,3357.891,2418.38,kg,2418.38,2418.38,kg
+2022-06-01,2022,6,202206,live_sheep,010410,Sheep; live,251,France,103306.23,971,u,31718,971,u
+2022-06-01,2022,6,202206,live_sheep,010410,Sheep; live,620,Portugal,2747.113,53,u,577,53,u
+2022-06-01,2022,6,202206,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",620,Portugal,2858.952,3006.5,kg,3006.5,3006.5,u
+2022-06-01,2022,6,202206,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",276,Germany,2194.975,771.96,kg,771.96,270.32,u
+2022-06-01,2022,6,202206,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,318736.985,434337,kg,434337,434337,kg
+2022-06-01,2022,6,202206,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,246911.673,193069.3,kg,193069.3,193069.3,kg
+2022-06-01,2022,6,202206,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,75094.502,9486,kg,9486,9486,kg
+2022-06-01,2022,6,202206,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,70618.294,2228,kg,2228,2228,kg
+2022-06-01,2022,6,202206,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,41795.946,47250,kg,47250,47250,kg
+2022-06-01,2022,6,202206,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,28778.267,18130,kg,18130,18130,kg
+2022-06-01,2022,6,202206,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,11907.371,8160,kg,8160,8160,kg
+2022-06-01,2022,6,202206,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1030.294,158.62,kg,158.62,158.62,kg
+2022-07-01,2022,7,202207,live_sheep,010410,Sheep; live,251,France,57437.361,252,u,22535.28,252,u
+2022-07-01,2022,7,202207,live_sheep,010410,Sheep; live,620,Portugal,9014.438,119,u,3335,119,u
+2022-07-01,2022,7,202207,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",620,Portugal,508.67,555.25,kg,555.25,555.25,u
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,307625.331,534900,kg,534900,534900,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,70446.652,45356,kg,45356,45356,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,63336.932,2074,kg,2074,2074,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,60643.899,12906,kg,12906,12906,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,38656.63,19806,kg,19806,19806,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",792,Türkiye,36912.576,23840,kg,23840,23840,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,36226.722,6378.3,kg,6378.3,6378.3,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",858,Uruguay,31006.328,26854,kg,26854,26854,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,29190.035,28613.2,kg,28613.2,28613.2,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",579,Norway,4247.148,85,kg,85,85,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2071.03,376.85,kg,376.85,376.85,kg
+2022-07-01,2022,7,202207,raw_wool_sheep,5101,"Wool, not carded or combed",528,Netherlands,1646.947,20,kg,20,20,kg
+2022-08-01,2022,8,202208,live_goat,010420,Goats; live,251,France,1485.446,25,u,488.87,25,u
+2022-08-01,2022,8,202208,live_sheep,010410,Sheep; live,251,France,113747.183,765,u,31579.5,765,u
+2022-08-01,2022,8,202208,live_sheep,010410,Sheep; live,380,Italy,27283.41,19,u,1384.76,19,u
+2022-08-01,2022,8,202208,live_sheep,010410,Sheep; live,620,Portugal,8285.06,95,u,2207.5,95,u
+2022-08-01,2022,8,202208,raw_hair_goat,510211,"Hair; fine animal hair, not carded or combed, of kashmir (cashmere) goats",842,USA,382.338,0.9,kg,0.9,0.9,kg
+2022-08-01,2022,8,202208,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,92883.722,6466,kg,6466,6466,kg
+2022-08-01,2022,8,202208,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,37875.92,6952.3,kg,6952.3,6952.3,kg
+2022-08-01,2022,8,202208,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,27008.484,28782.3,kg,28782.3,28782.3,kg
+2022-08-01,2022,8,202208,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,24275.863,35685,kg,35685,35685,kg
+2022-08-01,2022,8,202208,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,10369.745,7221,kg,7221,7221,kg
+2022-08-01,2022,8,202208,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,732.255,134.14,kg,134.14,134.14,kg
+2022-08-01,2022,8,202208,raw_wool_sheep,5101,"Wool, not carded or combed",20,Andorra,212.697,2100,kg,2100,2100,kg
+2022-09-01,2022,9,202209,live_goat,010420,Goats; live,251,France,3164.255,52,u,1125,52,u
+2022-09-01,2022,9,202209,live_sheep,010410,Sheep; live,300,Greece,112839.219,2187,u,12175.5,2187,u
+2022-09-01,2022,9,202209,live_sheep,010410,Sheep; live,251,France,70752.948,365,u,25046,365,u
+2022-09-01,2022,9,202209,live_sheep,010410,Sheep; live,380,Italy,10358.485,133,u,996.26,133,u
+2022-09-01,2022,9,202209,live_sheep,010410,Sheep; live,620,Portugal,3396.994,49,u,367.5,49,u
+2022-09-01,2022,9,202209,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",620,Portugal,2286.514,2565.25,kg,2565.25,2565.25,u
+2022-09-01,2022,9,202209,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",360,Indonesia,66862.142,264,kg,264,1000,u
+2022-09-01,2022,9,202209,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,89289.968,48849.8,kg,48849.8,48849.8,kg
+2022-09-01,2022,9,202209,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,77304.185,71836.5,kg,71836.5,71836.5,kg
+2022-09-01,2022,9,202209,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,70795.931,126520,kg,126520,126520,kg
+2022-09-01,2022,9,202209,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,63552.589,213,kg,213,213,kg
+2022-09-01,2022,9,202209,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,53007.349,13592,kg,13592,13592,kg
+2022-09-01,2022,9,202209,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,32707.199,52520,kg,52520,52520,kg
+2022-09-01,2022,9,202209,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,24002.447,6298,kg,6298,6298,kg
+2022-09-01,2022,9,202209,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2805.64,418.9,kg,418.9,418.9,kg
+2022-10-01,2022,10,202210,live_goat,010420,Goats; live,251,France,2417.694,49,u,808.4,49,u
+2022-10-01,2022,10,202210,live_sheep,010410,Sheep; live,251,France,153186.269,1901,u,44643.9,1901,u
+2022-10-01,2022,10,202210,live_sheep,010410,Sheep; live,380,Italy,149065.561,4401,u,16639.86,4401,u
+2022-10-01,2022,10,202210,live_sheep,010410,Sheep; live,300,Greece,130312.147,2293.6,u,13296.1,2293.6,u
+2022-10-01,2022,10,202210,live_sheep,010410,Sheep; live,620,Portugal,3438.983,50,u,375,50,u
+2022-10-01,2022,10,202210,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",380,Italy,1451.634,60,kg,60,196.2,u
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,258237.826,498441.3,kg,498441.3,498441.3,kg
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,194287.946,350200,kg,350200,350200,kg
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,156388.189,65066,kg,65066,65066,kg
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,112649.342,72001,kg,72001,72001,kg
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,52303.35,1774,kg,1774,1774,kg
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,48468.058,52820,kg,52820,52820,kg
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,32729.964,3268.18,kg,3268.18,3268.18,kg
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,3062.385,1448.71,kg,1448.71,1448.71,kg
+2022-10-01,2022,10,202210,raw_wool_sheep,5101,"Wool, not carded or combed",792,Türkiye,64.722,1,kg,1,1,kg
+2022-11-01,2022,11,202211,live_goat,010420,Goats; live,380,Italy,131546.931,1638,u,11467.8,1638,u
+2022-11-01,2022,11,202211,live_goat,010420,Goats; live,251,France,1729.881,34,u,595,34,u
+2022-11-01,2022,11,202211,live_sheep,010410,Sheep; live,251,France,1500700.923,25037,u,304500.3,25037,u
+2022-11-01,2022,11,202211,live_sheep,010410,Sheep; live,300,Greece,90193.288,1827,u,9809.9,1827,u
+2022-11-01,2022,11,202211,live_sheep,010410,Sheep; live,380,Italy,45130.716,1234,u,5397.52,1234,u
+2022-11-01,2022,11,202211,live_sheep,010410,Sheep; live,620,Portugal,5865.732,75,u,562.5,75,u
+2022-11-01,2022,11,202211,live_sheep,010410,Sheep; live,20,Andorra,2529.916,62,u,1550,62,u
+2022-11-01,2022,11,202211,live_sheep,010410,Sheep; live,568,"Other Europe, nes",530.466,13,u,325,13,u
+2022-11-01,2022,11,202211,raw_hair_goat,510211,"Hair; fine animal hair, not carded or combed, of kashmir (cashmere) goats",568,"Other Europe, nes",1247.86,6,kg,6,6,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,181401.888,45237,kg,45237,45237,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,74433.658,92054,kg,92054,92054,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,37554.547,5423,kg,5423,5423,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",792,Türkiye,18277.62,8740,kg,8740,8740,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,17119.745,5037,kg,5037,5037,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,6110.562,2097,kg,2097,2097,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1436.278,249.01,kg,249.01,249.01,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,169.464,5.5,kg,5.5,5.5,kg
+2022-11-01,2022,11,202211,raw_wool_sheep,5101,"Wool, not carded or combed",40,Austria,136.014,0.1,kg,0.1,0.1,kg
+2022-12-01,2022,12,202212,live_goat,010420,Goats; live,251,France,2607.388,34,u,864,34,u
+2022-12-01,2022,12,202212,live_sheep,010410,Sheep; live,251,France,5904756.743,104497,u,1127844.3,104497,u
+2022-12-01,2022,12,202212,live_sheep,010410,Sheep; live,380,Italy,155780.882,3432,u,16965,3432,u
+2022-12-01,2022,12,202212,live_sheep,010410,Sheep; live,300,Greece,75696.371,1215,u,5687.6,1215,u
+2022-12-01,2022,12,202212,live_sheep,010410,Sheep; live,620,Portugal,5257.344,73,u,3415,73,u
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,150323.367,22849,kg,22849,22849,kg
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,112423.413,76933.8,kg,76933.8,76933.8,kg
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,25124.344,791,kg,791,791,kg
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,22808.243,35720,kg,35720,35720,kg
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2344.489,352.48,kg,352.48,352.48,kg
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",528,Netherlands,196.02,0.2,kg,0.2,0.2,kg
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",208,Denmark,162.644,0.2,kg,0.2,0.2,kg
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,102.595,3,kg,3,3,kg
+2022-12-01,2022,12,202212,raw_wool_sheep,5101,"Wool, not carded or combed",246,Finland,95.638,0.1,kg,0.1,0.1,kg
+2023-01-01,2023,1,202301,live_goat,010420,Goats; live,251,France,138.317,2,u,49.4,2,u
+2023-01-01,2023,1,202301,live_sheep,010410,Sheep; live,251,France,1458674.942,93468.8,u,374632.9,93468.8,u
+2023-01-01,2023,1,202301,live_sheep,010410,Sheep; live,380,Italy,215330.096,3155.3,u,24321.05,3155.3,u
+2023-01-01,2023,1,202301,live_sheep,010410,Sheep; live,826,United Kingdom,17446.437,34,u,2720,34,u
+2023-01-01,2023,1,202301,live_sheep,010410,Sheep; live,620,Portugal,5815.26,90,u,625,90,u
+2023-01-01,2023,1,202301,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",251,France,2148.846,40.44,kg,40.44,60,u
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",568,"Other Europe, nes",245125.906,144631,kg,144631,144631,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,142022.283,32220,kg,32220,32220,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,99257.873,59281.6,kg,59281.6,59281.6,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,60743.008,18652,kg,18652,18652,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,58887.38,26080,kg,26080,26080,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,48686.649,9872.2,kg,9872.2,9872.2,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,25761.602,17411,kg,17411,17411,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,16453.88,6306.77,kg,6306.77,6306.77,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,2273.174,70,kg,70,70,kg
+2023-01-01,2023,1,202301,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,439.548,44.21,kg,44.21,44.21,kg
+2023-02-01,2023,2,202302,live_goat,010420,Goats; live,251,France,5294.374,89,u,1940.4,89,u
+2023-02-01,2023,2,202302,live_sheep,010410,Sheep; live,251,France,398982.192,7613,u,110766.4,7613,u
+2023-02-01,2023,2,202302,live_sheep,010410,Sheep; live,380,Italy,152620.913,4136,u,17707.5,4136,u
+2023-02-01,2023,2,202302,raw_hair_goat,510211,"Hair; fine animal hair, not carded or combed, of kashmir (cashmere) goats",440,Lithuania,2498.676,253.5,kg,253.5,253.5,kg
+2023-02-01,2023,2,202302,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",620,Portugal,5472.084,5006.75,kg,5006.75,5006.75,u
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",568,"Other Europe, nes",171590.379,90277,kg,90277,90277,kg
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,87758.319,37330,kg,37330,37330,kg
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,45622.281,13531,kg,13531,13531,kg
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,30767.874,957,kg,957,957,kg
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,29685.113,14987.6,kg,14987.6,14987.6,kg
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,25058.879,25185.9,kg,25185.9,25185.9,kg
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1866.12,315.52,kg,315.52,315.52,kg
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",616,Poland,69.691,0.1,kg,0.1,0.1,kg
+2023-02-01,2023,2,202302,raw_wool_sheep,5101,"Wool, not carded or combed",40,Austria,57.144,0.1,kg,0.1,0.1,kg
+2023-03-01,2023,3,202303,live_goat,010420,Goats; live,251,France,147.526,3,u,53,3,u
+2023-03-01,2023,3,202303,live_sheep,010410,Sheep; live,251,France,684256.595,11184,u,183932.2,11184,u
+2023-03-01,2023,3,202303,live_sheep,010410,Sheep; live,380,Italy,85339.747,1684,u,9230.04,1684,u
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",568,"Other Europe, nes",469817.573,212752,kg,212752,212752,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,245986.201,32040,kg,32040,32040,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,73572.834,43510.3,kg,43510.3,43510.3,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,67488.125,2100,kg,2100,2100,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,63089.336,19260,kg,19260,19260,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,52417.105,9174.24,kg,9174.24,9174.24,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,34944.812,23639.3,kg,23639.3,23639.3,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,34708.288,10046,kg,10046,10046,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,32416.117,34880,kg,34880,34880,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",858,Uruguay,12262.764,7938,kg,7938,7938,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1176.817,185.57,kg,185.57,185.57,kg
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",246,Finland,226.589,0,N/A,NA,0,N/A
+2023-03-01,2023,3,202303,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,199.064,10,kg,10,10,kg
+2023-04-01,2023,4,202304,live_goat,010420,Goats; live,251,France,1194.275,36,u,345,36,u
+2023-04-01,2023,4,202304,live_sheep,010410,Sheep; live,251,France,445602.507,7965,u,111460,7965,u
+2023-04-01,2023,4,202304,live_sheep,010410,Sheep; live,380,Italy,229287.866,9921,u,27175.38,9921,u
+2023-04-01,2023,4,202304,live_sheep,010410,Sheep; live,620,Portugal,119338.447,722,u,108809,722,u
+2023-04-01,2023,4,202304,raw_wool_sheep,5101,"Wool, not carded or combed",568,"Other Europe, nes",90540.466,44939,kg,44939,44939,kg
+2023-04-01,2023,4,202304,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,46797.582,13429,kg,13429,13429,kg
+2023-04-01,2023,4,202304,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,32921.077,1001,kg,1001,1001,kg
+2023-04-01,2023,4,202304,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,22944.475,2898.5,kg,2898.5,2898.5,kg
+2023-04-01,2023,4,202304,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,22659.062,35800,kg,35800,35800,kg
+2023-04-01,2023,4,202304,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,17041.109,5418,kg,5418,5418,kg
+2023-04-01,2023,4,202304,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,12185.139,5334.56,kg,5334.56,5334.56,kg
+2023-04-01,2023,4,202304,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2295.566,312.29,kg,312.29,312.29,kg
+2023-05-01,2023,5,202305,live_goat,010420,Goats; live,251,France,1685.115,36,u,679,36,u
+2023-05-01,2023,5,202305,live_sheep,010410,Sheep; live,251,France,295632.124,3731,u,86627.4,3731,u
+2023-05-01,2023,5,202305,live_sheep,010410,Sheep; live,620,Portugal,253947.35,1632,u,220976,1632,u
+2023-05-01,2023,5,202305,live_sheep,010410,Sheep; live,380,Italy,83773.113,642.16,u,6405.87,642.16,u
+2023-05-01,2023,5,202305,live_sheep,010410,Sheep; live,208,Denmark,82321.313,3735,u,9517.88,3735,u
+2023-05-01,2023,5,202305,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,129807.191,3982,kg,3982,3982,kg
+2023-05-01,2023,5,202305,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,117785.986,102763.3,kg,102763.3,102763.3,kg
+2023-05-01,2023,5,202305,raw_wool_sheep,5101,"Wool, not carded or combed",858,Uruguay,77349.377,43354,kg,43354,43354,kg
+2023-05-01,2023,5,202305,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,74073.652,12934,kg,12934,12934,kg
+2023-05-01,2023,5,202305,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,21575.954,6809.1,kg,6809.1,6809.1,kg
+2023-05-01,2023,5,202305,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1469.808,236.66,kg,236.66,236.66,kg
+2023-05-01,2023,5,202305,raw_wool_sheep,5101,"Wool, not carded or combed",246,Finland,230.011,0,N/A,NA,0,N/A
+2023-06-01,2023,6,202306,live_goat,010420,Goats; live,251,France,1474.113,36,u,721,36,u
+2023-06-01,2023,6,202306,live_sheep,010410,Sheep; live,620,Portugal,1867204.499,12284,u,1061932,12284,u
+2023-06-01,2023,6,202306,live_sheep,010410,Sheep; live,251,France,309306.836,3520,u,117025.3,3520,u
+2023-06-01,2023,6,202306,live_sheep,010410,Sheep; live,380,Italy,40526.456,546.81,u,12773.51,546.81,u
+2023-06-01,2023,6,202306,live_sheep,010410,Sheep; live,642,Romania,11039.263,41,u,2909.7,41,u
+2023-06-01,2023,6,202306,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,118545.355,3639,kg,3639,3639,kg
+2023-06-01,2023,6,202306,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,38489.331,27162.3,kg,27162.3,27162.3,kg
+2023-06-01,2023,6,202306,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,33214.133,85049.8,kg,85049.8,85049.8,kg
+2023-06-01,2023,6,202306,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,31128.381,11111.4,kg,11111.4,11111.4,kg
+2023-06-01,2023,6,202306,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2271.45,245.66,kg,245.66,245.66,kg
+2023-06-01,2023,6,202306,raw_wool_sheep,5101,"Wool, not carded or combed",528,Netherlands,786.974,0,N/A,NA,0,N/A
+2023-06-01,2023,6,202306,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,462.429,0.9,kg,0.9,0.9,kg
+2023-07-01,2023,7,202307,live_goat,010420,Goats; live,251,France,1549.909,30,u,438,30,u
+2023-07-01,2023,7,202307,live_sheep,010410,Sheep; live,251,France,514340.297,2531,u,148937,2531,u
+2023-07-01,2023,7,202307,live_sheep,010410,Sheep; live,620,Portugal,512436.825,3030,u,335044,3030,u
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,94445.707,14619,kg,14619,14619,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",568,"Other Europe, nes",64856.372,44732,kg,44732,44732,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,63154.148,12658,kg,12658,12658,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,60243.435,17110.9,kg,17110.9,17110.9,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",858,Uruguay,55153.527,21407,kg,21407,21407,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,55095.095,13944,kg,13944,13944,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,32512.046,7523.7,kg,7523.7,7523.7,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,31801.018,35840,kg,35840,35840,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,17460.807,13277.6,kg,13277.6,13277.6,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1002.266,165.29,kg,165.29,165.29,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",208,Denmark,557.176,5,kg,5,5,kg
+2023-07-01,2023,7,202307,raw_wool_sheep,5101,"Wool, not carded or combed",246,Finland,175.526,0,N/A,NA,0,N/A
+2023-08-01,2023,8,202308,live_sheep,010410,Sheep; live,620,Portugal,1067601.434,83691,u,414813,83691,u
+2023-08-01,2023,8,202308,live_sheep,010410,Sheep; live,251,France,112892.181,455,u,25022,455,u
+2023-08-01,2023,8,202308,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,108321.311,42658.93,kg,42658.93,42658.93,kg
+2023-08-01,2023,8,202308,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,40144.64,24688.4,kg,24688.4,24688.4,kg
+2023-08-01,2023,8,202308,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,13091.887,400,kg,400,400,kg
+2023-08-01,2023,8,202308,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,12697.924,7096,kg,7096,7096,kg
+2023-08-01,2023,8,202308,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,179.604,2.27,kg,2.27,2.27,kg
+2023-09-01,2023,9,202309,live_goat,010420,Goats; live,380,Italy,13585.532,21,u,1496,21,u
+2023-09-01,2023,9,202309,live_goat,010420,Goats; live,251,France,543.272,17,u,497,17,u
+2023-09-01,2023,9,202309,live_sheep,010410,Sheep; live,620,Portugal,1108690.953,34435.9,u,509944,34435.9,u
+2023-09-01,2023,9,202309,live_sheep,010410,Sheep; live,251,France,250632.342,3374,u,234689,3374,u
+2023-09-01,2023,9,202309,live_sheep,010410,Sheep; live,380,Italy,92951.162,1034,u,9010,1034,u
+2023-09-01,2023,9,202309,live_sheep,010410,Sheep; live,300,Greece,74937.842,1071,u,5995,1071,u
+2023-09-01,2023,9,202309,live_sheep,010410,Sheep; live,20,Andorra,448.72,21,u,79.5,21,u
+2023-09-01,2023,9,202309,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",528,Netherlands,251.283,31.22,kg,31.22,336,u
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,82175.311,12926,kg,12926,12926,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,76781.462,13827,kg,13827,13827,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,58093.663,19146,kg,19146,19146,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,43405.861,36900,kg,36900,36900,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,38536.501,29253.1,kg,29253.1,29253.1,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,35900.196,1120,kg,1120,1120,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,12222.257,5383.88,kg,5383.88,5383.88,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,4722.244,1730.3,kg,1730.3,1730.3,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",842,USA,234.862,1,kg,1,1,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,189.039,2,kg,2,2,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,101.101,1,kg,1,1,kg
+2023-09-01,2023,9,202309,raw_wool_sheep,5101,"Wool, not carded or combed",528,Netherlands,70.641,0.1,kg,0.1,0.1,kg
+2023-10-01,2023,10,202310,live_goat,010420,Goats; live,251,France,3968.348,77,u,5780,77,u
+2023-10-01,2023,10,202310,live_sheep,010410,Sheep; live,251,France,311874.448,3252,u,53508,3252,u
+2023-10-01,2023,10,202310,live_sheep,010410,Sheep; live,300,Greece,275684.019,1272,u,40162.4,1272,u
+2023-10-01,2023,10,202310,live_sheep,010410,Sheep; live,620,Portugal,239052.436,33753,u,295645,33753,u
+2023-10-01,2023,10,202310,live_sheep,010410,Sheep; live,380,Italy,102170.91,4138,u,11885,4138,u
+2023-10-01,2023,10,202310,live_sheep,010410,Sheep; live,20,Andorra,237.657,5,u,150,5,u
+2023-10-01,2023,10,202310,raw_hair_goat,510211,"Hair; fine animal hair, not carded or combed, of kashmir (cashmere) goats",568,"Other Europe, nes",521.895,4,kg,4,4,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",858,Uruguay,154973.328,47256,kg,47256,47256,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,62233.503,12924,kg,12924,12924,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,60354.015,19422,kg,19422,19422,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,28944.3,36700,kg,36700,36700,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,21209.591,6909.7,kg,6909.7,6909.7,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,17553.905,554,kg,554,554,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,15294.566,18333.4,kg,18333.4,18333.4,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2318.257,312.44,kg,312.44,312.44,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,137.545,4,kg,4,4,kg
+2023-10-01,2023,10,202310,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,65.931,6.3,kg,6.3,6.3,kg
+2023-11-01,2023,11,202311,live_goat,010420,Goats; live,20,Andorra,54.041,1,u,20,1,u
+2023-11-01,2023,11,202311,live_sheep,010410,Sheep; live,251,France,1752330.429,24517,u,318021.28,24517,u
+2023-11-01,2023,11,202311,live_sheep,010410,Sheep; live,300,Greece,580689.029,7279.8,u,75862.9,7279.8,u
+2023-11-01,2023,11,202311,live_sheep,010410,Sheep; live,380,Italy,262670,9034.95,u,24034.24,9034.95,u
+2023-11-01,2023,11,202311,live_sheep,010410,Sheep; live,620,Portugal,249302.893,2113.4,u,53614.92,2113.4,u
+2023-11-01,2023,11,202311,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",842,USA,877983.358,9704,kg,9704,6317,u
+2023-11-01,2023,11,202311,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,122535.595,39152,kg,39152,39152,kg
+2023-11-01,2023,11,202311,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,83480.11,13129,kg,13129,13129,kg
+2023-11-01,2023,11,202311,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,15585.464,13778,kg,13778,13778,kg
+2023-11-01,2023,11,202311,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,8421.273,260,kg,260,260,kg
+2023-11-01,2023,11,202311,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1359.837,209.19,kg,209.19,209.19,kg
+2023-11-01,2023,11,202311,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,237.219,2.8,kg,2.8,2.8,kg
+2023-12-01,2023,12,202312,live_goat,010420,Goats; live,300,Greece,61637.355,74,u,5192.4,74,u
+2023-12-01,2023,12,202312,live_sheep,010410,Sheep; live,251,France,5621350.328,86782,u,978201.34,86782,u
+2023-12-01,2023,12,202312,live_sheep,010410,Sheep; live,300,Greece,852330.644,4715,u,91542.4,4715,u
+2023-12-01,2023,12,202312,live_sheep,010410,Sheep; live,620,Portugal,511932.272,4940.8,u,121387.5,4940.8,u
+2023-12-01,2023,12,202312,live_sheep,010410,Sheep; live,380,Italy,234439.127,3426,u,21204.2,3426,u
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,93845.954,7128.5,kg,7128.5,7128.5,kg
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",818,Egypt,80905.884,16622,kg,16622,16622,kg
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,16440.549,18800,kg,18800,18800,kg
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,15936.196,4574,kg,4574,4574,kg
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,11666.266,14261.7,kg,14261.7,14261.7,kg
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",203,Czechia,11033.889,3365.4,kg,3365.4,3365.4,kg
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,9521.298,6606,kg,6606,6606,kg
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2323.19,326.36,kg,326.36,326.36,kg
+2023-12-01,2023,12,202312,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,104.277,1,kg,1,1,kg
+2024-01-01,2024,1,202401,live_sheep,010410,Sheep; live,251,France,1713039.879,30726,u,379132.29,30726,u
+2024-01-01,2024,1,202401,live_sheep,010410,Sheep; live,620,Portugal,758648.609,5606.4,u,272512.48,5606.4,u
+2024-01-01,2024,1,202401,live_sheep,010410,Sheep; live,380,Italy,78547.821,967,u,7430.17,967,u
+2024-01-01,2024,1,202401,live_sheep,010410,Sheep; live,300,Greece,5828.032,732,u,5126,732,u
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,129335.833,26473,kg,26473,26473,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,66271.876,19485,kg,19485,19485,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,60337.159,8989,kg,8989,8989,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,32036.968,20200,kg,20200,20200,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,29769.877,14753,kg,14753,14753,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,13304.266,9066.7,kg,9066.7,9066.7,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,6065.099,183.1,kg,183.1,183.1,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2003.295,354.15,kg,354.15,354.15,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,421.898,5,kg,5,5,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",428,Latvia,175.551,2.76,kg,2.76,2.76,kg
+2024-01-01,2024,1,202401,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,151.701,3.28,kg,3.28,3.28,kg
+2024-02-01,2024,2,202402,live_sheep,010410,Sheep; live,620,Portugal,964256.132,8163.035,u,502632.6,45999,u
+2024-02-01,2024,2,202402,live_sheep,010410,Sheep; live,251,France,811334.195,10337,u,196297.44,10337,u
+2024-02-01,2024,2,202402,live_sheep,010410,Sheep; live,300,Greece,235622.488,443,u,24413.1,443,u
+2024-02-01,2024,2,202402,live_sheep,010410,Sheep; live,380,Italy,95144.028,620.18,u,8744.5,620.18,u
+2024-02-01,2024,2,202402,live_sheep,010410,Sheep; live,276,Germany,43206.923,290,u,19060,290,u
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,66925.296,14556.39,kg,14556.39,14556.39,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,45664.879,13841,kg,13841,13841,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,32411.183,18818,kg,18818,18818,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,24549.933,148087.7,kg,148087.7,148087.7,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,20437.47,8179,kg,8179,8179,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,18557.042,573,kg,573,573,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,10187.911,18700,kg,18700,18700,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1912.823,256.73,kg,256.73,256.73,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,319.491,3.54,kg,3.54,3.54,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",156,China,176.666,1,kg,1,1,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,154.591,2.86,kg,2.86,2.86,kg
+2024-02-01,2024,2,202402,raw_wool_sheep,5101,"Wool, not carded or combed",616,Poland,75.887,1,kg,1,1,kg
+2024-03-01,2024,3,202403,live_sheep,010410,Sheep; live,620,Portugal,678220.535,6027.564,u,414047.2,4239,u
+2024-03-01,2024,3,202403,live_sheep,010410,Sheep; live,251,France,411679.484,4945,u,85192.15,4945,u
+2024-03-01,2024,3,202403,live_sheep,010410,Sheep; live,276,Germany,5562.402,1200,u,520,1200,u
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",818,Egypt,66562.044,27438,kg,27438,27438,kg
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,40255.353,379550,kg,379550,379550,kg
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,29415.759,902,kg,902,902,kg
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,2746.002,2.9,kg,2.9,2.9,kg
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2050.649,323.72,kg,323.72,323.72,kg
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",842,USA,458.524,1.8,kg,1.8,1.8,kg
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,245.353,2.74,kg,2.74,2.74,kg
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,136.174,2.68,kg,2.68,2.68,kg
+2024-03-01,2024,3,202403,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,69.234,0.5,kg,0.5,0.5,kg
+2024-04-01,2024,4,202404,live_goat,010420,Goats; live,380,Italy,5437.774,73,u,512.6,73,u
+2024-04-01,2024,4,202404,live_goat,010420,Goats; live,251,France,4655.42,89,u,1055,89,u
+2024-04-01,2024,4,202404,live_sheep,010410,Sheep; live,620,Portugal,1113367.434,8334,u,579408,8334,u
+2024-04-01,2024,4,202404,live_sheep,010410,Sheep; live,251,France,715608.22,10653,u,157531,10653,u
+2024-04-01,2024,4,202404,live_sheep,010410,Sheep; live,380,Italy,456877.088,6132,u,45917.3,6132,u
+2024-04-01,2024,4,202404,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",300,Greece,5040.975,781.8,kg,781.8,781,u
+2024-04-01,2024,4,202404,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",842,USA,598672.376,9519,kg,9519,4302,u
+2024-04-01,2024,4,202404,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",458,Malaysia,168163.343,140,kg,140,3066,u
+2024-04-01,2024,4,202404,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,81104.991,39523,kg,39523,39523,kg
+2024-04-01,2024,4,202404,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,61567.108,19667,kg,19667,19667,kg
+2024-04-01,2024,4,202404,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,55153.269,1285.29,kg,1285.29,1285.29,kg
+2024-04-01,2024,4,202404,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,46914.273,14114,kg,14114,14114,kg
+2024-04-01,2024,4,202404,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,42767.725,13792,kg,13792,13792,kg
+2024-04-01,2024,4,202404,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1195.856,173.93,kg,173.93,173.93,kg
+2024-04-01,2024,4,202404,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,101.109,1.86,kg,1.86,1.86,kg
+2024-05-01,2024,5,202405,live_goat,010420,Goats; live,380,Italy,5908.666,6,u,465,6,u
+2024-05-01,2024,5,202405,live_goat,010420,Goats; live,251,France,492.713,11,u,109,11,u
+2024-05-01,2024,5,202405,live_sheep,010410,Sheep; live,620,Portugal,1136089.356,7760,u,588983,7760,u
+2024-05-01,2024,5,202405,live_sheep,010410,Sheep; live,251,France,285953.373,3931,u,67527.43,3931,u
+2024-05-01,2024,5,202405,live_sheep,010410,Sheep; live,380,Italy,168272.735,4783.5,u,14711.91,4783.5,u
+2024-05-01,2024,5,202405,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",458,Malaysia,54131.578,44,kg,44,900,u
+2024-05-01,2024,5,202405,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,251977.766,47303,kg,47303,47303,kg
+2024-05-01,2024,5,202405,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,89271.727,2753,kg,2753,2753,kg
+2024-05-01,2024,5,202405,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,39980.967,15230,kg,15230,15230,kg
+2024-05-01,2024,5,202405,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2373.933,308.74,kg,308.74,308.74,kg
+2024-05-01,2024,5,202405,raw_wool_sheep,5101,"Wool, not carded or combed",246,Finland,171.622,0,N/A,NA,0,N/A
+2024-06-01,2024,6,202406,live_goat,010420,Goats; live,251,France,892.459,20,u,237,20,u
+2024-06-01,2024,6,202406,live_sheep,010410,Sheep; live,620,Portugal,478965.461,4808.4,u,267915.8,4808.4,u
+2024-06-01,2024,6,202406,live_sheep,010410,Sheep; live,380,Italy,112521.054,1364,u,9334.3,1364,u
+2024-06-01,2024,6,202406,live_sheep,010410,Sheep; live,251,France,98662.236,371,u,25057,371,u
+2024-06-01,2024,6,202406,live_sheep,010410,Sheep; live,276,Germany,1170.601,500,u,111,500,u
+2024-06-01,2024,6,202406,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",458,Malaysia,162969.209,157,kg,157,3066,u
+2024-06-01,2024,6,202406,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",842,USA,4088.022,45,kg,45,2100,u
+2024-06-01,2024,6,202406,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",203,Czechia,3397.703,148.44,kg,148.44,483,u
+2024-06-01,2024,6,202406,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,180463.106,58196,kg,58196,58196,kg
+2024-06-01,2024,6,202406,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,100023.787,25855,kg,25855,25855,kg
+2024-06-01,2024,6,202406,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,54140.977,1677,kg,1677,1677,kg
+2024-06-01,2024,6,202406,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,3699.45,631.79,kg,631.79,631.79,kg
+2024-06-01,2024,6,202406,raw_wool_sheep,5101,"Wool, not carded or combed",752,Sweden,2407.326,34,kg,34,34,kg
+2024-06-01,2024,6,202406,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,55.011,1.46,kg,1.46,1.46,kg
+2024-07-01,2024,7,202407,live_sheep,010410,Sheep; live,380,Italy,205474.16,2188.7,u,20430.28,2188.7,u
+2024-07-01,2024,7,202407,live_sheep,010410,Sheep; live,620,Portugal,136099.58,1903.561,u,76035.8,2294,u
+2024-07-01,2024,7,202407,live_sheep,010410,Sheep; live,251,France,127526.343,214,u,24031.5,214,u
+2024-07-01,2024,7,202407,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",458,Malaysia,135211.482,136,kg,136,2500,u
+2024-07-01,2024,7,202407,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,52219.841,13897,kg,13897,13897,kg
+2024-07-01,2024,7,202407,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,13978.267,430,kg,430,430,kg
+2024-07-01,2024,7,202407,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1383.554,233.36,kg,233.36,233.36,kg
+2024-07-01,2024,7,202407,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,356.358,16.77,kg,16.77,16.77,kg
+2024-07-01,2024,7,202407,raw_wool_sheep,5101,"Wool, not carded or combed",757,Switzerland,68.86,1,kg,1,1,kg
+2024-08-01,2024,8,202408,live_goat,010420,Goats; live,251,France,564.451,9,u,214,9,u
+2024-08-01,2024,8,202408,live_sheep,010410,Sheep; live,380,Italy,74660.577,876,u,6401.59,876,u
+2024-08-01,2024,8,202408,live_sheep,010410,Sheep; live,620,Portugal,51110.729,580,u,46930,580,u
+2024-08-01,2024,8,202408,live_sheep,010410,Sheep; live,251,France,13351.566,142,u,2513,142,u
+2024-08-01,2024,8,202408,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",568,"Other Europe, nes",56.977,1,kg,1,1,u
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,74922.458,13014,kg,13014,13014,kg
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,46256.416,35300,kg,35300,35300,kg
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",246,Finland,11177.519,17,kg,17,17,kg
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,6730.128,204,kg,204,204,kg
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,3733.13,4520,kg,4520,4520,kg
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1812.825,283.18,kg,283.18,283.18,kg
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,393.774,16,kg,16,16,kg
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",20,Andorra,121.134,1100,kg,1100,1100,kg
+2024-08-01,2024,8,202408,raw_wool_sheep,5101,"Wool, not carded or combed",858,Uruguay,76.568,0.9,kg,0.9,0.9,kg
+2024-09-01,2024,9,202409,live_goat,010420,Goats; live,251,France,2276.208,31,u,604,31,u
+2024-09-01,2024,9,202409,live_sheep,010410,Sheep; live,251,France,166872.548,576,u,36803.75,576,u
+2024-09-01,2024,9,202409,live_sheep,010410,Sheep; live,620,Portugal,95689.34,1041.2,u,25279,1041.2,u
+2024-09-01,2024,9,202409,live_sheep,010410,Sheep; live,380,Italy,16952.343,10.38,u,1581.08,10.38,u
+2024-09-01,2024,9,202409,raw_hair_goat,510211,"Hair; fine animal hair, not carded or combed, of kashmir (cashmere) goats",826,United Kingdom,71.856,0.7,kg,0.7,0.7,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,103782.316,37858,kg,37858,37858,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,72409.41,6013,kg,6013,6013,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,34649.843,1040,kg,1040,1040,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,5219.82,6312.5,kg,6312.5,6312.5,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2047.891,266.25,kg,266.25,266.25,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,233.148,7,kg,7,7,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,127.508,2.5,kg,2.5,2.5,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,71.034,0.5,kg,0.5,0.5,kg
+2024-09-01,2024,9,202409,raw_wool_sheep,5101,"Wool, not carded or combed",842,USA,58.273,0.25,kg,0.25,0.25,kg
+2024-10-01,2024,10,202410,live_sheep,010410,Sheep; live,300,Greece,491176.14,1250,u,68744,1250,u
+2024-10-01,2024,10,202410,live_sheep,010410,Sheep; live,380,Italy,299231.006,643,u,35396.9,643,u
+2024-10-01,2024,10,202410,live_sheep,010410,Sheep; live,251,France,198934.538,741,u,41117.5,741,u
+2024-10-01,2024,10,202410,live_sheep,010410,Sheep; live,620,Portugal,16135.163,144,u,5125,144,u
+2024-10-01,2024,10,202410,live_sheep,010410,Sheep; live,276,Germany,339.878,250,u,33,250,u
+2024-10-01,2024,10,202410,raw_hair_goat,510211,"Hair; fine animal hair, not carded or combed, of kashmir (cashmere) goats",826,United Kingdom,10075.835,15810,kg,15810,15810,kg
+2024-10-01,2024,10,202410,raw_hair_goat,510211,"Hair; fine animal hair, not carded or combed, of kashmir (cashmere) goats",251,France,7434.072,171.4,kg,171.4,171.4,kg
+2024-10-01,2024,10,202410,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",458,Malaysia,105199.892,89,kg,89,1932,u
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,64884.228,12833,kg,12833,12833,kg
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,59624.069,19563,kg,19563,19563,kg
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,25621.205,41563.97,kg,41563.97,41563.97,kg
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,16483.263,504,kg,504,504,kg
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,2288.31,407.23,kg,407.23,407.23,kg
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,1159.132,222.82,kg,222.82,222.82,kg
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",528,Netherlands,252.981,3,kg,3,3,kg
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,202.058,5.66,kg,5.66,5.66,kg
+2024-10-01,2024,10,202410,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,88.761,1,kg,1,1,kg
+2024-11-01,2024,11,202411,live_goat,010420,Goats; live,300,Greece,1079637.91,1910,u,105071,1910,u
+2024-11-01,2024,11,202411,live_goat,010420,Goats; live,380,Italy,662814.034,1529,u,91742.7,1529,u
+2024-11-01,2024,11,202411,live_sheep,010410,Sheep; live,251,France,953689.905,13146,u,147226.3,13146,u
+2024-11-01,2024,11,202411,live_sheep,010410,Sheep; live,380,Italy,84553.442,1358,u,9701,1358,u
+2024-11-01,2024,11,202411,live_sheep,010410,Sheep; live,620,Portugal,6718.25,67,u,502.5,67,u
+2024-11-01,2024,11,202411,live_sheep,010410,Sheep; live,276,Germany,344.874,1,u,35,1,u
+2024-11-01,2024,11,202411,live_sheep,010410,Sheep; live,20,Andorra,276.384,13,u,390,13,u
+2024-11-01,2024,11,202411,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,67438.891,2115,kg,2115,2115,kg
+2024-11-01,2024,11,202411,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,11803.509,19664.1,kg,19664.1,19664.1,kg
+2024-11-01,2024,11,202411,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,1678.882,292.78,kg,292.78,292.78,kg
+2024-11-01,2024,11,202411,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,394.219,17.5,kg,17.5,17.5,kg
+2024-11-01,2024,11,202411,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,252.764,6.52,kg,6.52,6.52,kg
+2024-12-01,2024,12,202412,live_goat,010420,Goats; live,300,Greece,1702130.531,4364,u,162745,4364,u
+2024-12-01,2024,12,202412,live_goat,010420,Goats; live,380,Italy,109476.636,154,u,8497,154,u
+2024-12-01,2024,12,202412,live_goat,010420,Goats; live,251,France,85.087,1,u,14,1,u
+2024-12-01,2024,12,202412,live_sheep,010410,Sheep; live,251,France,5937069.414,82121,u,895193.2,82121,u
+2024-12-01,2024,12,202412,live_sheep,010410,Sheep; live,380,Italy,98424.049,659.2,u,25353.35,659.2,u
+2024-12-01,2024,12,202412,live_sheep,010410,Sheep; live,620,Portugal,43156.837,295,u,8005.5,295,u
+2024-12-01,2024,12,202412,live_sheep,010410,Sheep; live,300,Greece,1394.093,1330.4,u,316,1330.4,u
+2024-12-01,2024,12,202412,raw_hide_goat,410330,"Hides and skins; raw, of swine, (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",764,Thailand,92.255,2,kg,2,2,u
+2024-12-01,2024,12,202412,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",458,Malaysia,256236.769,237,kg,237,5000,u
+2024-12-01,2024,12,202412,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",702,Singapore,172256.808,98,kg,98,2934,u
+2024-12-01,2024,12,202412,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,59734.816,19905.73,kg,19905.73,19905.73,kg
+2024-12-01,2024,12,202412,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,16891.745,0,N/A,NA,0,N/A
+2024-12-01,2024,12,202412,raw_wool_sheep,5101,"Wool, not carded or combed",788,Tunisia,12586.938,17560,kg,17560,17560,kg
+2024-12-01,2024,12,202412,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,8823.107,9466.65,kg,9466.65,9466.65,kg
+2024-12-01,2024,12,202412,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,5954.675,189,kg,189,189,kg
+2024-12-01,2024,12,202412,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,452.535,4.8,kg,4.8,4.8,kg
+2024-12-01,2024,12,202412,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,417.002,10.02,kg,10.02,10.02,kg
+2024-12-01,2024,12,202412,raw_wool_sheep,5101,"Wool, not carded or combed",826,United Kingdom,68.531,0.5,kg,0.5,0.5,kg
+2025-01-01,2025,1,202501,live_goat,010420,Goats; live,300,Greece,403080.912,1390,u,41959.7,1390,u
+2025-01-01,2025,1,202501,live_goat,010420,Goats; live,380,Italy,203251.296,434,u,20636.2,434,u
+2025-01-01,2025,1,202501,live_sheep,010410,Sheep; live,251,France,1273689.118,21644,u,284495.8,21644,u
+2025-01-01,2025,1,202501,live_sheep,010410,Sheep; live,380,Italy,103239.778,1110,u,7830.87,1110,u
+2025-01-01,2025,1,202501,live_sheep,010410,Sheep; live,620,Portugal,16888.917,175,u,8023,175,u
+2025-01-01,2025,1,202501,raw_hide_sheep,410320,"Hides and skins; raw, of reptiles (fresh or salted, dried, limed, pickled or otherwise preserved, but not tanned, parchment-dressed or further prepared), whether or not dehaired or split",704,Viet Nam,89477.449,359,kg,359,1000,u
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",36,Australia,61639.621,12689,kg,12689,12689,kg
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",554,New Zealand,59246.719,19829,kg,19829,19829,kg
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",380,Italy,35037.013,1128,kg,1128,1128,kg
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",276,Germany,28930.654,6535.02,kg,6535.02,6535.02,kg
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",100,Bulgaria,11150.964,23268.7,kg,23268.7,23268.7,kg
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",251,France,3344.772,460.3,kg,460.3,460.3,kg
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",620,Portugal,737.185,1203.7,kg,1203.7,1203.7,kg
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",56,Belgium,168.559,2,kg,2,2,kg
+2025-01-01,2025,1,202501,raw_wool_sheep,5101,"Wool, not carded or combed",300,Greece,155.699,3,kg,3,3,kg
