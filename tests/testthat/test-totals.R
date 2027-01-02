@@ -1178,31 +1178,138 @@ suppressMessages({
   })
 
   test_that("at_least_one match works with agg mcnodes", {
-    # Create a test module with mock data
-    test_module <- setup_test_mcmodule()
-    test_module <- agg_variates(
-      test_module,
-      c("p_1_x"),
-      agg_keys = c("scenario_id", "category")
-    )
-    test_module <- agg_variates(
-      test_module,
-      c("p_2"),
-      agg_keys = c("scenario_id", "category")
-    )
+    # Aggregated input module for at_least_one alignment tests (#113).
+    make_agg_module <- function(order = seq_len(5L), keep_variates = FALSE) {
+      data <- data.frame(
+        scenario_id = rep("0", 5L),
+        mov_id = c("m1", "m1", "m1", "m2", "m2"),
+        health_id = c("h1", "h1", "h2", "h3", "h3"),
+        animal_category = c("calf", "cow", "calf", "calf", "cow"),
+        p_a = c(0.1, 0.2, 0.3, 0.4, 0.5),
+        p_b = c(0.02, 0.04, 0.06, 0.08, 0.10),
+        p_c = c(0.01, 0.02, 0.03, 0.04, 0.05),
+        stringsAsFactors = FALSE
+      )
+      data <- data[order, , drop = FALSE]
+      rownames(data) <- NULL
 
-    # At least one with agg mcmodules
-    result <- at_least_one(
-      test_module,
-      c("p_1_x_agg", "p_2_agg"),
-      name = "p_combined"
-    )
+      keys <- c("scenario_id", "mov_id", "health_id", "animal_category")
+      inputs <- c("p_a", "p_b", "p_c")
+      nodes <- lapply(inputs, function(input) {
+        list(
+          mcnode = mc2d::mcdata(
+            data[[input]],
+            type = "0",
+            nvariates = nrow(data)
+          ),
+          data_name = "animals",
+          keys = keys,
+          type = "in_node"
+        )
+      })
+      names(nodes) <- inputs
 
-    # Check aggregated keys
-    expect_equal(
-      result$node_list$p_combined$agg_keys,
-      c("scenario_id", "category")
-    )
+      module <- list(node_list = nodes, data = list(animals = data))
+      for (input in inputs) {
+        module <- agg_variates(
+          mcmodule = module,
+          mc_name = input,
+          agg_keys = c("scenario_id", "mov_id", "health_id"),
+          agg_suffix = "hag",
+          keep_variates = keep_variates
+        )
+      }
+      module
+    }
+
+    # Independent reference (base R, not agg_variates()): one combined
+    # probability per herd group, in first-appearance order.
+    group_reference <- function(module, node_name) {
+      data <- module$data$animals
+      key_tab <- unique(data[c("scenario_id", "mov_id", "health_id")])
+      vapply(seq_len(nrow(key_tab)), function(i) {
+        rows <- data$scenario_id == key_tab$scenario_id[i] &
+          data$mov_id == key_tab$mov_id[i] &
+          data$health_id == key_tab$health_id[i]
+        1 - prod(1 - data[[node_name]][rows])
+      }, numeric(1))
+    }
+
+    test_that("at_least_one combines aligned aggregated nodes (#113)", {
+      agg_keys <- c("scenario_id", "mov_id", "health_id")
+
+      # Default and shuffled row order: first-appearance group order differs.
+      for (order in list(seq_len(5L), c(4L, 1L, 3L, 5L, 2L))) {
+        module <- make_agg_module(order)
+        expected_keys <- unique(module$data$animals[agg_keys])
+        expected <- 1 - (1 - group_reference(module, "p_a")) *
+          (1 - group_reference(module, "p_b")) *
+          (1 - group_reference(module, "p_c"))
+
+        result <- at_least_one(
+          module,
+          c("p_a_hag", "p_b_hag", "p_c_hag"),
+          name = "p_any"
+        )
+        node <- result$node_list$p_any
+
+        expect_s3_class(node$mcnode, "mcnode")
+        expect_identical(node$type, "total")
+        expect_setequal(node$param, c("p_a_hag", "p_b_hag", "p_c_hag"))
+        expect_identical(node$agg_keys, agg_keys)
+        expect_equal(dim(node$mcnode)[3], nrow(expected_keys))
+        expect_equal(nrow(node$summary), nrow(expected_keys))
+        expect_equal(nrow(mc_keys(result, "p_any")), nrow(expected_keys))
+        expect_equal(as.numeric(node$mcnode), expected)
+      }
+    })
+
+    test_that("at_least_one combines keep_variates aggregated nodes (#113)", {
+      module <- make_agg_module(keep_variates = TRUE)
+      data <- module$data$animals
+
+      result <- at_least_one(
+        module,
+        c("p_a_hag", "p_b_hag", "p_c_hag"),
+        name = "p_any"
+      )
+      node <- result$node_list$p_any
+
+      expect_equal(dim(node$mcnode)[3], nrow(data))
+      expect_equal(nrow(node$summary), nrow(data))
+      expect_true(isTRUE(node$keep_variates))
+
+      # Each original variate carries its group's combined probability.
+      key_tab <- unique(data[c("scenario_id", "mov_id", "health_id")])
+      group_id <- function(d) paste(d$scenario_id, d$mov_id, d$health_id)
+      grp_index <- match(group_id(data), group_id(key_tab))
+
+      group_p <- 1 - (1 - group_reference(module, "p_a")) *
+        (1 - group_reference(module, "p_b")) *
+        (1 - group_reference(module, "p_c"))
+      expect_equal(as.numeric(node$mcnode), group_p[grp_index])
+    })
+
+    test_that("at_least_one handles single and unaligned aggregated nodes (#113)", {
+      module <- make_agg_module()
+
+      result <- at_least_one(module, "p_a_hag", name = "p_only")
+      expect_equal(
+        as.numeric(result$node_list$p_only$mcnode),
+        as.numeric(module$node_list$p_a_hag$mcnode)
+      )
+
+      # Aggregate p_a by a different key set -> different complete key table.
+      unaligned <- agg_variates(
+        mcmodule = module,
+        mc_name = "p_a",
+        agg_keys = c("scenario_id", "mov_id")
+      )
+      expect_error(
+        at_least_one(unaligned, c("p_a_hag", "p_b_hag", "p_a_agg")),
+        "exactly two mc_nodes"
+      )
+    })
   })
 
   test_that("totals work with mcnodes with multiple data_name", {

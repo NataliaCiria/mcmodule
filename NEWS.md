@@ -12,6 +12,8 @@
 
 * Added `data-raw/water_example.R`, which generates the water-supply quantitative microbial risk assessment example data, node specifications, data keys, and pathway expressions.
 
+* Added sheep and goat pox (SGP) introduction-risk example. Now `inst/extdata/sgp/` contains prepared input tables, `sgp_data_keys.R`, `sgp_expressions.R`, `sgp_mctable.csv` and `run_sgp_example.R`, documented in `?sgp_data` and covered by tests. `data-raw/sgp/sgp_clean_data.R` documents how the CSV tables are processed from the raw extracts (#124).
+
 * `mctable_bounds()` gains `drop_constant`, which drops inputs whose bounds do not vary (`binf == bsup`), including inputs made constant by a transformation. It defaults to `TRUE`. Dropped inputs are returned in the new `dropped` element, added to `fixed` when `if_not_sampled != "exclude"`, and created as fixed nodes by `eval_module()` and `trial_totals()` (#106).
 
 * `mctable_sobol_matrices()` gains `transformation` and `drop_constant` arguments. Mapped values are now transformed with `mctable$transformation` by default, matching `mctable_bounds()`, which also enables categorical `sample_space` definitions. Constant inputs are dropped by default before the matrices are built and their names are stored in `attr(X, "dropped")`.
