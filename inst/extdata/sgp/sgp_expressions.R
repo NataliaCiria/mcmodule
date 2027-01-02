@@ -121,7 +121,7 @@ products_entry_exp <- quote({
 
   # Probability that contamination reaches the destination through products
   p_entry_product <- p_inf_animal *
-    (1 - p_animal_mortality) *
+    p_animal_survival *
     (1 - clinical_se_origin) *
     p_contam_product *
     p_contag_product *
