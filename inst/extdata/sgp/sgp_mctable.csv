@@ -10,7 +10,6 @@ border_present,"TRUE if disease is present in any neighboring country",NA,"n_bor
 n_border_present,"Number of neighboring countries with disease present",NA,NA,NA,"min = 0, max = 15"
 n_border_years_info,"Total years of health status information for neighboring countries",NA,NA,NA,"min = 5, max = 30"
 n_border_years_outbreaks,"Total years of outbreaks in neighboring countries",NA,NA,NA,"min = 0, max = 20"
-live_animals,"Live animals imports (TRUE if live animals, FALSE if animal products)",NA,pathway,"value=='live_animals'",NA
 p_herds_surveillance,"Proportion of herds visited for surveillance at origin",runif,NA,NA,"min = 0.05, max = 0.95"
 p_animals_inspected,"Proportion of animals inspected per herd at origin",runif,NA,NA,"min = 0.05, max = 0.95"
 clinical_se_origin,"Sensitivity of clinical inspection at origin",runif,NA,NA,"min = 0.2, max = 0.95"

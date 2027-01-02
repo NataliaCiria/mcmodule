@@ -31,18 +31,18 @@ beyond the protection zone), \code{r0_min}, \code{r0_mode}, \code{r0_max} (withi
 basic reproduction number), \code{inf_period_min}, \code{inf_period_mode},
 \code{inf_period_max} (infectious period, days), \code{n_herds_pos_min},
 \code{n_herds_pos_mode}, \code{n_herds_pos_max} (infected herds before detection),
-\code{p_animal_mortality_min}, \code{p_animal_mortality_mode},
-\code{p_animal_mortality_max} (mortality of infected animals),
+\code{p_animal_survival_min}, \code{p_animal_survival_mode},
+\code{p_animal_survival_max} (probability of survival of infected animals),
 \code{p_contam_product_min}, \code{p_contam_product_mode}, \code{p_contam_product_max}
-(product contamination), \code{p_contag_product_min}, \code{p_contag_product_mode},
-\code{p_contag_product_max} (product infectiousness), \code{p_elimin_min},
-\code{p_elimin_mode}, \code{p_elimin_max} (removal by visual screening),
+(probability of product contamination), \code{p_contag_product_min}, \code{p_contag_product_mode},
+\code{p_contag_product_max} (probability of product infectiousness), \code{p_elimin_min},
+\code{p_elimin_mode}, \code{p_elimin_max} (probability of removal by visual screening),
 \code{p_virus_survival_min}, \code{p_virus_survival_mode}, \code{p_virus_survival_max}
-(virus survival), \code{qty_per_animal_mean}, \code{qty_per_animal_sd} (product
+(probability of virus survival), \code{qty_per_animal_mean}, \code{qty_per_animal_sd} (product
 quantity per source animal), \code{p_exposure_min}, \code{p_exposure_mode},
-\code{p_exposure_max} (exposure after entry), \code{p_contam_exposure_min},
-\code{p_contam_exposure_max} (contamination at exposure),
-\code{p_indir_trans_min}, \code{p_indir_trans_max} (indirect transmission).}
+\code{p_exposure_max} (probability of exposure after entry), \code{p_contam_exposure_min},
+\code{p_contam_exposure_max} (probability of contamination at exposure),
+\code{p_indir_trans_min}, \code{p_indir_trans_max} (probability of indirect transmission).}
 \item{\code{sgp_mctable.csv}}{\code{mcnode} specification table consumed by
 \code{\link[=set_mctable]{set_mctable()}}. Columns: \code{mcnode}, \code{description}, \code{mc_func},
 \code{from_variable}, \code{transformation}, \code{sample_space}.}
@@ -63,20 +63,20 @@ scripts used to prepare the tables are archived in the package source
 repository (\verb{data-raw/sgp/}).
 }
 \description{
-Input tables, model expressions and data keys for the sheep and
-goat pox (SGP) to calculate the risk of introducing sheep and goat pox (SGP)
-into Spain through legal imports. The example is illustrative and does
+Input tables, model expressions and data keys for the sheep and goat pox
+(SGP) introduction-risk example, which estimates the risk of introducing
+SGP into Spain through legal imports. The example is illustrative and does
 not describe the current risk of SGP introduction into Spain.
 }
 \details{
 Trade quantities and import operations are taken from UN Comtrade and the
 Spanish Chamber of Commerce (2022--2025); disease status and outbreak
 histories from WOAH WAHIS, including the status of neighbouring countries;
-and small-ruminant census data from Eurostat, with FAO data for countries
-not covered by Eurostat. Trade quantities are summarised as the minimum,
-median (mode) and maximum over the available records within each
-country--commodity combination, and import operations likewise from the
-Chamber of Commerce records.
+and small-ruminant census data from Eurostat, with FAO 2000 World Census
+data (1996--2005) for countries not covered by Eurostat. Trade quantities
+are summarised as the minimum, median (mode) and maximum over the
+available records within each country--commodity combination, and import
+operations likewise from the Chamber of Commerce records.
 
 Epidemiological parameters in \code{other_param.csv} are specified as PERT
 (minimum, mode, maximum) or normal (mean, sd) distributions. They were
@@ -90,6 +90,14 @@ transmission parameters from the PARAMETRA database (Antonopoulos et al.,
 2025; records from Tadesse et al., 2024; Bhanuprakash et al., 2006).
 These values were supplemented with outbreak data reported to WAHIS and
 with expert opinion where published estimates were unavailable.
+
+The \code{sample_space} column of \code{sgp_mctable.csv} is not used by the example.
+Its bounds are reasonable parameter ranges for exploring model behaviour and
+stability in a sample design-based sensitivity analysis, and they may differ
+from the data or from the distribution parameters. See the
+\href{https://nataliaciria.com/mcmodule/articles/sensitivity_analysis.html}{sensitivity analysis vignette}
+for \code{\link[=mctable_bounds]{mctable_bounds()}}, \code{\link[=mctable_sobol_matrices]{mctable_sobol_matrices()}} and sample-design
+workflows.
 
 The three scenarios in the example are the baseline (\code{"0"}) and two
 interventions that increase surveillance at destination or at origin
@@ -118,6 +126,9 @@ The current status of sheep pox disease. \emph{Comparative Immunology,
 Microbiology and Infectious Diseases}, 29(1), 27--60.
 \doi{10.1016/j.cimid.2005.12.001}.
 
+CCE (2026). \emph{Cámara de Comercio de España - Base de datos de Comercio
+Exterior}. \url{https://aduanas.camara.es/}.
+
 De Vos, C. J., Petie, R., Van Klink, E. G. M., & Swanenburg, M. (2022).
 Rapid risk assessment tool (RRAT) to prioritize emerging and re-emerging
 livestock diseases for risk management. \emph{Frontiers in Veterinary
@@ -129,6 +140,14 @@ EFSA AHAW Panel (2014). Scientific opinion on sheep and goat pox.
 EFSA AHAW Panel (2021). Assessment of the control measures of the category
 A diseases of Animal Health Law: sheep and goat pox. \emph{EFSA Journal},
 19(12), e06933. \doi{10.2903/j.efsa.2021.6933}.
+
+Eurostat (2026). \emph{Livestock population database}.
+\url{https://ec.europa.eu/eurostat/web/main/data/database?node_code=apro_mt_ls}.
+
+FAO (2013). \emph{2000 World Census of Agriculture: Analysis and
+International Comparison of the Results (1996-2005)}. FAO Statistical
+Development Series 13. Rome: Food and Agriculture Organization of the
+United Nations. ISBN 978-92-5-107026-0.
 
 Gale, P., Kelly, L., & Snary, E. L. (2016). Qualitative assessment of the
 entry of capripoxviruses into Great Britain from the European Union
@@ -143,22 +162,11 @@ goat pox diseases in South Wollo Zone north east Ethiopia.
 UN (2026). \emph{Comtrade - Commodity Trade Statistics Database}.
 \url{https://comtradeplus.un.org/}.
 
-CCE (2026). \emph{Cámara de Comercio de España - Base de datos de Comercio
-Exterior}. \url{https://aduanas.camara.es/}.
-
 WOAH (2026). \emph{WAHIS - World Animal Health Information System}.
 \url{https://wahis.woah.org/}.
-
-Eurostat (2026). \emph{Livestock population database}.
-\url{https://ec.europa.eu/eurostat/web/main/data/database?node_code=apro_mt_ls}.
-
-FAO (2013). \emph{2000 World Census of Agriculture: Analysis and
-International Comparison of the Results (1996-2005)}. FAO Statistical
-Development Series 13. Rome: Food and Agriculture Organization of the
-United Nations. ISBN 978-92-5-107026-0.
 }
 \seealso{
 \code{\link[=set_data_keys]{set_data_keys()}}, \code{\link[=set_mctable]{set_mctable()}}, \code{\link[=eval_module]{eval_module()}},
-\code{\link[=trial_totals]{trial_totals()}}
+\code{\link[=trial_totals]{trial_totals()}}, \code{\link[=mctable_bounds]{mctable_bounds()}}, \code{\link[=mctable_sobol_matrices]{mctable_sobol_matrices()}}
 }
 \keyword{datasets}

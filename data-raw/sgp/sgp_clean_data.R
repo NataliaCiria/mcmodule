@@ -116,7 +116,7 @@ camara_comercio_by_country_commodity <-
     ),
   ) %>%
   group_by(country_code, taric) %>%
-  summarise(,
+  summarise(
     camara_comercio_records = n(),
     import_operations_mode = median(NUM_OPERACIONES, na.rm = TRUE),
     import_operations_max = max(NUM_OPERACIONES, na.rm = TRUE),
@@ -385,6 +385,8 @@ disease_by_country <- wahis_status_by_country %>%
   )%>%
   mutate(border_present = n_border_present > 0)
 
+# NA is 0 outbreaks declared
+disease_by_country[is.na(disease_by_country)]<-0
 
 ## Census by country FAO
 fao_all <- bind_rows(fao_sheep, fao_goat) %>%

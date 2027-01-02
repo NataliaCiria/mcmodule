@@ -1,8 +1,8 @@
 #' Sheep and Goat Pox Example Data
 #'
-#' Input tables, model expressions and data keys for the sheep and
-#' goat pox (SGP) to calculate the risk of introducing sheep and goat pox (SGP)
-#' into Spain through legal imports. The example is illustrative and does
+#' Input tables, model expressions and data keys for the sheep and goat pox
+#' (SGP) introduction-risk example, which estimates the risk of introducing
+#' SGP into Spain through legal imports. The example is illustrative and does
 #' not describe the current risk of SGP introduction into Spain.
 #'
 #' @format Files stored in `inst/extdata/sgp/`, read with
@@ -31,18 +31,18 @@
 #'   basic reproduction number), `inf_period_min`, `inf_period_mode`,
 #'   `inf_period_max` (infectious period, days), `n_herds_pos_min`,
 #'   `n_herds_pos_mode`, `n_herds_pos_max` (infected herds before detection),
-#'   `p_animal_mortality_min`, `p_animal_mortality_mode`,
-#'   `p_animal_mortality_max` (mortality of infected animals),
+#'   `p_animal_survival_min`, `p_animal_survival_mode`,
+#'   `p_animal_survival_max` (probability of survival of infected animals),
 #'   `p_contam_product_min`, `p_contam_product_mode`, `p_contam_product_max`
-#'   (product contamination), `p_contag_product_min`, `p_contag_product_mode`,
-#'   `p_contag_product_max` (product infectiousness), `p_elimin_min`,
-#'   `p_elimin_mode`, `p_elimin_max` (removal by visual screening),
+#'   (probability of product contamination), `p_contag_product_min`, `p_contag_product_mode`,
+#'   `p_contag_product_max` (probability of product infectiousness), `p_elimin_min`,
+#'   `p_elimin_mode`, `p_elimin_max` (probability of removal by visual screening),
 #'   `p_virus_survival_min`, `p_virus_survival_mode`, `p_virus_survival_max`
-#'   (virus survival), `qty_per_animal_mean`, `qty_per_animal_sd` (product
+#'   (probability of virus survival), `qty_per_animal_mean`, `qty_per_animal_sd` (product
 #'   quantity per source animal), `p_exposure_min`, `p_exposure_mode`,
-#'   `p_exposure_max` (exposure after entry), `p_contam_exposure_min`,
-#'   `p_contam_exposure_max` (contamination at exposure),
-#'   `p_indir_trans_min`, `p_indir_trans_max` (indirect transmission).}
+#'   `p_exposure_max` (probability of exposure after entry), `p_contam_exposure_min`,
+#'   `p_contam_exposure_max` (probability of contamination at exposure),
+#'   `p_indir_trans_min`, `p_indir_trans_max` (probability of indirect transmission).}
 #'   \item{`sgp_mctable.csv`}{`mcnode` specification table consumed by
 #'   [set_mctable()]. Columns: `mcnode`, `description`, `mc_func`,
 #'   `from_variable`, `transformation`, `sample_space`.}
@@ -61,11 +61,11 @@
 #' Trade quantities and import operations are taken from UN Comtrade and the
 #' Spanish Chamber of Commerce (2022--2025); disease status and outbreak
 #' histories from WOAH WAHIS, including the status of neighbouring countries;
-#' and small-ruminant census data from Eurostat, with FAO data for countries
-#' not covered by Eurostat. Trade quantities are summarised as the minimum,
-#' median (mode) and maximum over the available records within each
-#' country--commodity combination, and import operations likewise from the
-#' Chamber of Commerce records.
+#' and small-ruminant census data from Eurostat, with FAO 2000 World Census
+#' data (1996--2005) for countries not covered by Eurostat. Trade quantities
+#' are summarised as the minimum, median (mode) and maximum over the
+#' available records within each country--commodity combination, and import
+#' operations likewise from the Chamber of Commerce records.
 #'
 #' Epidemiological parameters in `other_param.csv` are specified as PERT
 #' (minimum, mode, maximum) or normal (mean, sd) distributions. They were
@@ -79,6 +79,14 @@
 #' 2025; records from Tadesse et al., 2024; Bhanuprakash et al., 2006).
 #' These values were supplemented with outbreak data reported to WAHIS and
 #' with expert opinion where published estimates were unavailable.
+#'
+#' The `sample_space` column of `sgp_mctable.csv` is not used by the example.
+#' Its bounds are reasonable parameter ranges for exploring model behaviour and
+#' stability in a sample design-based sensitivity analysis, and they may differ
+#' from the data or from the distribution parameters. See the
+#' [sensitivity analysis vignette](https://nataliaciria.com/mcmodule/articles/sensitivity_analysis.html)
+#' for [mctable_bounds()], [mctable_sobol_matrices()] and sample-design
+#' workflows.
 #'
 #' The three scenarios in the example are the baseline (`"0"`) and two
 #' interventions that increase surveillance at destination or at origin
@@ -107,6 +115,9 @@
 #'   Microbiology and Infectious Diseases}, 29(1), 27--60.
 #'   \doi{10.1016/j.cimid.2005.12.001}.
 #'
+#' CCE (2026). \emph{Cámara de Comercio de España - Base de datos de Comercio
+#'   Exterior}. \url{https://aduanas.camara.es/}.
+#'
 #' De Vos, C. J., Petie, R., Van Klink, E. G. M., & Swanenburg, M. (2022).
 #'   Rapid risk assessment tool (RRAT) to prioritize emerging and re-emerging
 #'   livestock diseases for risk management. \emph{Frontiers in Veterinary
@@ -118,6 +129,14 @@
 #' EFSA AHAW Panel (2021). Assessment of the control measures of the category
 #'   A diseases of Animal Health Law: sheep and goat pox. \emph{EFSA Journal},
 #'   19(12), e06933. \doi{10.2903/j.efsa.2021.6933}.
+#'
+#' Eurostat (2026). \emph{Livestock population database}.
+#'   \url{https://ec.europa.eu/eurostat/web/main/data/database?node_code=apro_mt_ls}.
+#'
+#' FAO (2013). \emph{2000 World Census of Agriculture: Analysis and
+#'   International Comparison of the Results (1996-2005)}. FAO Statistical
+#'   Development Series 13. Rome: Food and Agriculture Organization of the
+#'   United Nations. ISBN 978-92-5-107026-0.
 #'
 #' Gale, P., Kelly, L., & Snary, E. L. (2016). Qualitative assessment of the
 #'   entry of capripoxviruses into Great Britain from the European Union
@@ -132,22 +151,11 @@
 #' UN (2026). \emph{Comtrade - Commodity Trade Statistics Database}.
 #'   \url{https://comtradeplus.un.org/}.
 #'
-#' CCE (2026). \emph{Cámara de Comercio de España - Base de datos de Comercio
-#'   Exterior}. \url{https://aduanas.camara.es/}.
-#'
 #' WOAH (2026). \emph{WAHIS - World Animal Health Information System}.
 #'   \url{https://wahis.woah.org/}.
 #'
-#' Eurostat (2026). \emph{Livestock population database}.
-#'   \url{https://ec.europa.eu/eurostat/web/main/data/database?node_code=apro_mt_ls}.
-#'
-#' FAO (2013). \emph{2000 World Census of Agriculture: Analysis and
-#'   International Comparison of the Results (1996-2005)}. FAO Statistical
-#'   Development Series 13. Rome: Food and Agriculture Organization of the
-#'   United Nations. ISBN 978-92-5-107026-0.
-#'
 #' @seealso [set_data_keys()], [set_mctable()], [eval_module()],
-#'   [trial_totals()]
+#'   [trial_totals()], [mctable_bounds()], [mctable_sobol_matrices()]
 #' @examples
 #' list.files(system.file("extdata", "sgp", package = "mcmodule"))
 #'
