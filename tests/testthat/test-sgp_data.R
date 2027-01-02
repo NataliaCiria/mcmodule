@@ -242,7 +242,8 @@ suppressMessages({
 
     env <- new.env(parent = globalenv())
     expect_no_error(suppressMessages(sys.source(tmp, envir = env)))
-
+    expect_true(all(c("sgp_data_keys", "inf_origin_exp",
+                      "animal_entry_exp", "products_entry_exp") %in% ls(env)))
     expect_s3_class(env$sgp_imports, "mcmodule")
     expect_true(all(c(
       "p_entry_total",

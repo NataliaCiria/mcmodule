@@ -46,7 +46,7 @@ other_param <- read.csv(
 )
 
 # Data keys and node specifications
-source(data_file("sgp_data_keys.R"))
+source(data_file("sgp_data_keys.R"), local = TRUE)
 set_data_keys(sgp_data_keys)
 
 sgp_mctable <- read.csv(
@@ -56,7 +56,7 @@ sgp_mctable <- read.csv(
 set_mctable(sgp_mctable)
 
 # Model expressions (inf_origin_exp, animal_entry_exp, products_entry_exp)
-source(data_file("sgp_expressions.R"))
+source(data_file("sgp_expressions.R"), local = TRUE)
 
 ## What-if scenarios ---------------------------------------------------------
 
